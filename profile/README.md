@@ -3,11 +3,11 @@
 Welcome to the official Global Parkinson's Genetics Program (GP2) code repositories!
 
 ## Current Release
-Our latest release is release 12, last updated July 2026.
-* Blog post [here](https://gp2.org/the-components-of-gp2s-12th-data-release/)
-* DOI: 10.5281/zenodo.20932193
-* When using GP2 release 12 data please use the following acknowledgement:
- > “Data (DOI 10.5281/zenodo.20932193, release 12) and/or code used in the preparation of this article were obtained from the Global Parkinson’s Genetics Program (GP2). GP2 is funded by the Aligning Science Across Parkinson’s (ASAP) initiative and implemented by The Michael J. Fox Foundation for Parkinson’s Research (gp2.org). For a complete list of GP2 members see gp2.org.”
+Our latest release is release 13, last updated December 2026.
+* Blog post [here](https://gp2.org/the-components-of-gp2s-13th-data-release/)
+* DOI: 10.5281/zenodo.24689857
+* When using GP2 release 13 data please use the following acknowledgement:
+ > “Data (DOI 10.5281/zenodo.24689857, release 13) and/or code used in the preparation of this article were obtained from the Global Parkinson’s Genetics Program (GP2). GP2 is funded by the Aligning Science Across Parkinson’s (ASAP) initiative and implemented by The Michael J. Fox Foundation for Parkinson’s Research (gp2.org). For a complete list of GP2 members see gp2.org.”
 
 For a list of previous releases and DOIs, please [see here](https://github.com/GP2code/releases/blob/main/README.md) 
 
@@ -19,7 +19,8 @@ For a list of previous releases and DOIs, please [see here](https://github.com/G
 ---
 ## Interesting in Getting Access? 
 
-<img width="2455" height="1359" alt="Screenshot 2026-07-01 at 11 03 30 AM" src="https://github.com/user-attachments/assets/d49202f4-cb31-4f26-a0a1-44a00da4a620" />
+<img width="2413" height="1311" alt="image" src="https://github.com/user-attachments/assets/448be077-057d-4c48-b760-d875756ac73f" />
+
 
 * Latest Blogs: https://gp2.org/updates/?post_type=Data%20Release#results
    
